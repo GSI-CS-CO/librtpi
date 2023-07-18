@@ -2,7 +2,7 @@ image: debian:latest
 
 before_script:
   - apt update -qq
-  - apt install -y -qq build-essential autoconf autoconf-archive automake pkg-config
+  - apt install -y -qq build-essential autoconf autoconf-archive automake libtool m4 pkg-config
   - autoreconf --install
 
 stages:          # List of stages for jobs, and their order of execution
